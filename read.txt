@@ -1,0 +1,1 @@
+dotnet ef dbcontext  scaffold "Data Source=10.1.3.150;Initial Catalog=UserManagement;Persist Security Info=True;User ID=DarEngi;Password=Test@12345;Encrypt=True;Trust Server Certificate=True" Microsoft.EntityFrameworkCore.SqlServer --output-dir=EFModels --context=UmsContext --force 
